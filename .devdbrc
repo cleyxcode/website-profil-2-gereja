@@ -1,0 +1,6 @@
+[
+  {
+    "type": "sqlite",
+    "path": "/home/xcode/project-laravel/project-jemaat-souhuru/database/database.sqlite"
+  }
+]
